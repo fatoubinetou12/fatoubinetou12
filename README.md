@@ -7,6 +7,7 @@ Je m'intéresse aux risques qui se traduisent en décisions concrètes : quel ac
 ## Projets à découvrir
 
 - **[Cyber TPRM Platform](https://github.com/fatoubinetou12/Cyber-TPRM-Platform) | Risques fournisseurs.** Application Python, Streamlit et SQLite sur 20 fournisseurs fictifs : questionnaire de sécurité, cotation des risques et suivi des corrections. Exemple : pour un fournisseur cloud coté critique, la vérification prioritaire porte sur le MFA des comptes privilégiés. La preuve attendue est un export daté indiquant leur statut MFA.
+- **[Agent IA sous contrôle](https://github.com/fatoubinetou12/agent-ia-sous-controle) | Gouvernance et traçabilité.** Simulation des permissions d’un agent de support IT : accès hors périmètre bloqué, validation humaine avant un envoi externe et journal de décisions horodaté.
 - **[NovaBank](https://github.com/fatoubinetou12/novabank-grc) | SMSI et contrôles ISO 27001.** Étude de cas académique : cartographie des risques, plan de traitement et contrôle de retrait des droits lors d'un départ.
 - **[Solaris](#solaris--refonte-dun-si-multisite) | Audit d'architecture et continuité.** Étude de cas académique en équipe sur la modernisation d'un SI réparti entre Paris et Lyon.
 - **[Cluster Hyper-V](#cluster-hyper-v--haute-disponibilité) | Résilience de l'infrastructure.** Travaux pratiques sur un cluster Windows à deux hôtes et stockage partagé.
